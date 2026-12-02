@@ -1,22 +1,6 @@
 {
-  "fetchedAt": "2026-12-01T15:47:54.887Z",
+  "fetchedAt": "2026-12-02T13:31:41.465Z",
   "gigs": [
-    {
-      "id": "hnfbgao21b99svg5e65gpe14jk_20261201",
-      "date": "2026-12-01",
-      "startTime": null,
-      "endTime": null,
-      "endDate": "2026-12-02",
-      "bands": [
-        "feds"
-      ],
-      "venue": "[REMINDER] - update your Feds calendar!",
-      "status": "unmatched",
-      "title": "[REMINDER] - update your Feds calendar!",
-      "location": "",
-      "description": "Reminder for everyone to update the Feds availability calendar.",
-      "htmlLink": "https://www.google.com/calendar/event?eid=aG5mYmdhbzIxYjk5c3ZnNWU2NWdwZTE0amtfMjAyNjEyMDEgZDVzNWZjcGhoYWZtMG52Z2NlazI1bzlrMThAZw"
-    },
     {
       "id": "09kb47ed2ad1rnn0p767hgv9ro",
       "date": "2026-12-13",
@@ -166,6 +150,20 @@
       "location": "",
       "description": "Reminder for everyone to update the Feds availability calendar.",
       "htmlLink": "https://www.google.com/calendar/event?eid=aG5mYmdhbzIxYjk5c3ZnNWU2NWdwZTE0amtfMjAyNzAzMDEgZDVzNWZjcGhoYWZtMG52Z2NlazI1bzlrMThAZw"
+    },
+    {
+      "id": "15fp95u84nsva46ph7hsctagua",
+      "date": "2027-03-03",
+      "startTime": null,
+      "endTime": null,
+      "endDate": "2027-03-09",
+      "bands": [],
+      "venue": "No James",
+      "status": "unmatched",
+      "title": "No James",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MTVmcDk1dTg0bnN2YTQ2cGg3aHNjdGFndWEgZDVzNWZjcGhoYWZtMG52Z2NlazI1bzlrMThAZw"
     },
     {
       "id": "7n0qc85kmljdq8kh2lfli0avja",
