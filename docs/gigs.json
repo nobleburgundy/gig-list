@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T04:24:21.613Z",
+  "fetchedAt": "2026-12-10T19:59:12.640Z",
   "gigs": [
     {
       "id": "09kb47ed2ad1rnn0p767hgv9ro",
@@ -320,6 +320,22 @@
       "location": "",
       "description": "Reminder for everyone to update the Feds availability calendar.",
       "htmlLink": "https://www.google.com/calendar/event?eid=aG5mYmdhbzIxYjk5c3ZnNWU2NWdwZTE0amtfMjAyNzA3MDEgZDVzNWZjcGhoYWZtMG52Z2NlazI1bzlrMThAZw"
+    },
+    {
+      "id": "2ibl8aph8ed66psl82u2mun50p",
+      "date": "2027-07-23",
+      "startTime": null,
+      "endTime": null,
+      "endDate": "2027-07-25",
+      "bands": [
+        "feds"
+      ],
+      "venue": "Silver Bay alternative?",
+      "status": "hold",
+      "title": "(h) Silver Bay alternative?",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MmlibDhhcGg4ZWQ2NnBzbDgydTJtdW41MHAgZDVzNWZjcGhoYWZtMG52Z2NlazI1bzlrMThAZw"
     },
     {
       "id": "681ef10410emgd5bnu4tbm1rjk",
