@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T10:05:14.738Z",
+  "fetchedAt": "2026-12-12T03:35:09.014Z",
   "gigs": [
     {
       "id": "09kb47ed2ad1rnn0p767hgv9ro",
@@ -86,7 +86,7 @@
       "status": "confirmed",
       "title": "(c) TD at White Squirrel",
       "location": "",
-      "description": "",
+      "description": "Show 6p-8\n\nJeffrey Robert Larson Duo 6pm\nTumbling Daisies 7pm",
       "htmlLink": "https://www.google.com/calendar/event?eid=MGtmdGhmdW9kMTYzOHBzMDZkM3Q0b3RlaXIgZDVzNWZjcGhoYWZtMG52Z2NlazI1bzlrMThAZw"
     },
     {
@@ -226,6 +226,22 @@
       "location": "",
       "description": "Reminder for everyone to update the Feds availability calendar.",
       "htmlLink": "https://www.google.com/calendar/event?eid=aG5mYmdhbzIxYjk5c3ZnNWU2NWdwZTE0amtfMjAyNzA1MDEgZDVzNWZjcGhoYWZtMG52Z2NlazI1bzlrMThAZw"
+    },
+    {
+      "id": "0h41ntd9lsaetg4291e3nlqnhf",
+      "date": "2027-05-02",
+      "startTime": null,
+      "endTime": null,
+      "endDate": "2027-05-10",
+      "bands": [
+        "td"
+      ],
+      "venue": "DHGF",
+      "status": "hold",
+      "title": "(h) TD @ DHGF",
+      "location": "",
+      "description": "Submitted application for Duluth Homegrown Fest",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MGg0MW50ZDlsc2FldGc0MjkxZTNubHFuaGYgZDVzNWZjcGhoYWZtMG52Z2NlazI1bzlrMThAZw"
     },
     {
       "id": "5tarp6rmkedsvgmcek22eh6bar",
