@@ -1,20 +1,6 @@
 {
-  "fetchedAt": "2026-12-13T23:59:01.928Z",
+  "fetchedAt": "2026-12-14T13:39:31.271Z",
   "gigs": [
-    {
-      "id": "09kb47ed2ad1rnn0p767hgv9ro",
-      "date": "2026-12-13",
-      "startTime": null,
-      "endTime": null,
-      "endDate": "2026-12-14",
-      "bands": [],
-      "venue": "Cedar)",
-      "status": "unmatched",
-      "title": "No Jay (Xmas show @ Cedar)",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MDlrYjQ3ZWQyYWQxcm5uMHA3NjdoZ3Y5cm8gZDVzNWZjcGhoYWZtMG52Z2NlazI1bzlrMThAZw"
-    },
     {
       "id": "4jcfak8qist0qf9ura7b81nhc7",
       "date": "2026-12-20",
@@ -346,11 +332,11 @@
       "bands": [
         "feds"
       ],
-      "venue": "Silver Bay alternative?",
-      "status": "hold",
-      "title": "(h) Silver Bay alternative?",
+      "venue": "Silver Bay",
+      "status": "confirmed",
+      "title": "(C) Silver Bay",
       "location": "",
-      "description": "",
+      "description": "Email from a group in Silver Bay that puts on concerts in the summer. \n\n$2000",
       "htmlLink": "https://www.google.com/calendar/event?eid=MmlibDhhcGg4ZWQ2NnBzbDgydTJtdW41MHAgZDVzNWZjcGhoYWZtMG52Z2NlazI1bzlrMThAZw"
     },
     {
@@ -382,22 +368,6 @@
       "location": "",
       "description": "Reminder for everyone to update the Feds availability calendar.",
       "htmlLink": "https://www.google.com/calendar/event?eid=aG5mYmdhbzIxYjk5c3ZnNWU2NWdwZTE0amtfMjAyNzA4MDEgZDVzNWZjcGhoYWZtMG52Z2NlazI1bzlrMThAZw"
-    },
-    {
-      "id": "_6t1j0ha384s30b9o8kpkab9k6gsk2b9p6gok2ba18ko3ch1n6kq3ggq470",
-      "date": "2027-08-13",
-      "startTime": null,
-      "endTime": null,
-      "endDate": "2027-08-16",
-      "bands": [
-        "feds"
-      ],
-      "venue": "Silver Bay",
-      "status": "confirmed",
-      "title": "[c] Feds at Silver Bay",
-      "location": "",
-      "description": "Email from a group in Silver Bay that puts on concerts in the summer. \n\n$2000\n\nSlight chance of opening for Jimmy Dale Gilmore ",
-      "htmlLink": "https://www.google.com/calendar/event?eid=XzZ0MWowaGEzODRzMzBiOW84a3BrYWI5azZnc2syYjlwNmdvazJiYTE4a28zY2gxbjZrcTNnZ3E0NzAgZDVzNWZjcGhoYWZtMG52Z2NlazI1bzlrMThAZw"
     },
     {
       "id": "hnfbgao21b99svg5e65gpe14jk_20270901",
