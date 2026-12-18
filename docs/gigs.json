@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T11:57:00.385Z",
+  "fetchedAt": "2026-12-18T17:28:20.277Z",
   "gigs": [
     {
       "id": "4jcfak8qist0qf9ura7b81nhc7",
@@ -205,10 +205,10 @@
         "td"
       ],
       "venue": "Dusty's",
-      "status": "hold",
-      "title": "(H) TD at Dusty's",
+      "status": "confirmed",
+      "title": "(C) TD at Dusty's",
       "location": "",
-      "description": "",
+      "description": "Showtime: TBA\nCover: $10\nLineup: Tumbling Daisies, TBD",
       "htmlLink": "https://www.google.com/calendar/event?eid=NTc3bGFhYjU1cmk1Z2ZkMXM3bnNoZTJhdnUgZDVzNWZjcGhoYWZtMG52Z2NlazI1bzlrMThAZw"
     },
     {
