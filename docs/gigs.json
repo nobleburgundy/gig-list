@@ -1,20 +1,6 @@
 {
-  "fetchedAt": "2026-12-28T00:32:43.158Z",
+  "fetchedAt": "2026-12-28T07:42:07.846Z",
   "gigs": [
-    {
-      "id": "62gq137fleu9udmfq88lnalsm9",
-      "date": "2026-12-22",
-      "startTime": null,
-      "endTime": null,
-      "endDate": "2026-12-28",
-      "bands": [],
-      "venue": "No Jay",
-      "status": "unmatched",
-      "title": "No Jay (CT)",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=NjJncTEzN2ZsZXU5dWRtZnE4OGxuYWxzbTkgZDVzNWZjcGhoYWZtMG52Z2NlazI1bzlrMThAZw"
-    },
     {
       "id": "5n3bjkun603hftlpon9ukv68kn",
       "date": "2026-12-31",
