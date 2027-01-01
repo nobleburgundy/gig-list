@@ -1,20 +1,6 @@
 {
-  "fetchedAt": "2027-01-01T02:24:23.681Z",
+  "fetchedAt": "2027-01-01T10:00:07.978Z",
   "gigs": [
-    {
-      "id": "5n3bjkun603hftlpon9ukv68kn",
-      "date": "2026-12-31",
-      "startTime": null,
-      "endTime": null,
-      "endDate": "2027-01-01",
-      "bands": [],
-      "venue": "No Jay",
-      "status": "unmatched",
-      "title": "No Jay",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=NW4zYmprdW42MDNoZnRscG9uOXVrdjY4a24gZDVzNWZjcGhoYWZtMG52Z2NlazI1bzlrMThAZw"
-    },
     {
       "id": "hnfbgao21b99svg5e65gpe14jk_20270101",
       "date": "2027-01-01",
@@ -508,6 +494,22 @@
       "location": "",
       "description": "Reminder for everyone to update the Feds availability calendar.",
       "htmlLink": "https://www.google.com/calendar/event?eid=aG5mYmdhbzIxYjk5c3ZnNWU2NWdwZTE0amtfMjAyNzEyMDEgZDVzNWZjcGhoYWZtMG52Z2NlazI1bzlrMThAZw"
+    },
+    {
+      "id": "hnfbgao21b99svg5e65gpe14jk_20280101",
+      "date": "2028-01-01",
+      "startTime": null,
+      "endTime": null,
+      "endDate": "2028-01-02",
+      "bands": [
+        "feds"
+      ],
+      "venue": "[REMINDER] - update your Feds calendar!",
+      "status": "unmatched",
+      "title": "[REMINDER] - update your Feds calendar!",
+      "location": "",
+      "description": "Reminder for everyone to update the Feds availability calendar.",
+      "htmlLink": "https://www.google.com/calendar/event?eid=aG5mYmdhbzIxYjk5c3ZnNWU2NWdwZTE0amtfMjAyODAxMDEgZDVzNWZjcGhoYWZtMG52Z2NlazI1bzlrMThAZw"
     }
   ]
 }
