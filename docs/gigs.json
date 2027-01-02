@@ -1,22 +1,6 @@
 {
-  "fetchedAt": "2027-01-02T05:06:00.227Z",
+  "fetchedAt": "2027-01-02T12:30:57.184Z",
   "gigs": [
-    {
-      "id": "hnfbgao21b99svg5e65gpe14jk_20270101",
-      "date": "2027-01-01",
-      "startTime": null,
-      "endTime": null,
-      "endDate": "2027-01-02",
-      "bands": [
-        "feds"
-      ],
-      "venue": "[REMINDER] - update your Feds calendar!",
-      "status": "unmatched",
-      "title": "[REMINDER] - update your Feds calendar!",
-      "location": "",
-      "description": "Reminder for everyone to update the Feds availability calendar.",
-      "htmlLink": "https://www.google.com/calendar/event?eid=aG5mYmdhbzIxYjk5c3ZnNWU2NWdwZTE0amtfMjAyNzAxMDEgZDVzNWZjcGhoYWZtMG52Z2NlazI1bzlrMThAZw"
-    },
     {
       "id": "0kfthfuod1638ps06d3t4oteir",
       "date": "2027-01-02",
@@ -49,10 +33,10 @@
     },
     {
       "id": "_6h0kch9g64qk2b9o88rk4b9k6h0jaba16t0jcb9j64o32hho8l234e2584",
-      "date": "2027-01-22",
+      "date": "2027-01-29",
       "startTime": null,
       "endTime": null,
-      "endDate": "2027-02-01",
+      "endDate": "2027-02-08",
       "bands": [],
       "venue": "No James",
       "status": "unmatched",
